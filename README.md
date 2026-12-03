@@ -1,53 +1,58 @@
 # Java Instagram Clone
 
-Java Instagram Clone is an Android application inspired by Instagram's core social features. Users can create accounts, log in, share images, and view posts from other users through a social feed.
+An Android application built around a few Instagram-like actions: create an account, sign in, share an image, and read a feed of posts. Authentication, post data, and images are stored in Firebase.
 
 ## Features
 
-- User registration and login
-- User authentication
-- Create and share image posts
-- View personal posts
-- View posts shared by other users
-- Display the username/name of the user who shared a post
-- Social feed displaying posts from users
-- Image storage and retrieval
-- User data management
+- Registration and login
+- Share an image post
+- View your own posts
+- View posts from other users, with the name of the person who shared them
+- Store users, posts, and images in Firebase
 
 ## Technologies
 
 - Java
 - Android SDK
 - Firebase Authentication
-- Firebase Firestore
+- Cloud Firestore
 - Firebase Storage
 - Picasso
 - RecyclerView
 - View Binding
 - Material Components
-- ConstraintLayout
 
-## How It Works
+The module compiles with Java 11.
 
-1. Create an account using the registration screen.
-2. Log in with the registered account.
-3. View posts through the social feed.
-4. Upload and share images.
-5. View your own shared posts.
-6. See posts shared by other users along with their username/name.
-
-## Getting Started
-
-### Requirements
+## Requirements
 
 - Android Studio
 - JDK 11
 - Android SDK
-- Firebase project
+- A Firebase project with Authentication, Firestore, and Storage enabled
 
-### Installation
-
-1. Clone the repository:
+## Installation
 
 ```bash
 git clone https://github.com/AliMukhtarli/JavaInstagramClone.git
+cd JavaInstagramClone
+```
+
+Open the folder in Android Studio. The app expects Firebase configuration at `app/google-services.json`. Use the file downloaded from your own Firebase Android app, then sync Gradle.
+
+## Usage
+
+1. Register an account.
+2. Sign in.
+3. Open the feed.
+4. Upload an image.
+5. Confirm that the post appears with the account name.
+
+## Project structure
+
+```text
+app/              Android application module
+gradle/           Gradle wrapper
+build.gradle
+settings.gradle
+```
